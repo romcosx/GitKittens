@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <h2>Add New Event</h2>
+    <form method="POST">
+        <label for="title">Title</label>
+        <input type="text" id="title" name="title" required placeholder="e.g. Gym Workout">
+
+        <label for="description">Description</label>
+        <textarea id="description" name="description" rows="4" placeholder="Details..."></textarea>
+
+        <button type="submit" class="button">Save Event</button>
+    </form>
+    <a href="{{ url_for('index') }}" style="display:block; text-align:center; margin-top:1rem;">Cancel</a>
+{% endblock %}
